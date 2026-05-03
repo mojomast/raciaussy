@@ -1,0 +1,23 @@
+{
+  "name": "raciaussy",
+  "version": "0.1.0",
+  "description": "TypeScript CLI for household RACI responsibility assignment and role clarity.",
+  "type": "module",
+  "bin": {
+    "racia": "dist/cli.js",
+    "raciaussy": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "keywords": ["raci", "household", "responsibility", "cli", "coordination"],
+  "author": "Mojomast Tournament Build",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
